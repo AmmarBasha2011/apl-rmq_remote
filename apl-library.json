@@ -1,0 +1,20 @@
+{
+  "name": "rmq_remote",
+  "package": "rmq-remote",
+  "version": "1.0.0",
+  "title": "مكتبة rmq_remote — مكتبة remote للغة APL للغة APL",
+  "description": "مكتبة remote للغة APL. كلمات عربية للغة APL تلف حزمة remote.",
+  "entry": "rmq_remote_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rmq-remote"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rmq_remote"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rmq_remote"
+}
