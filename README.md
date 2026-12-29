@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة rmq_remote للغة APL
 
 مكتبة remote للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `remote`.
